@@ -17,22 +17,22 @@
     "@setlist/golden-gen": "workspace:*"
   },
   "devDependencies": {
-    "@fontsource/architects-daughter": "5.3.0",
-    "@fontsource/caveat": "5.3.0",
-    "@fontsource/homemade-apple": "5.3.0",
-    "@fontsource/indie-flower": "5.3.0",
-    "@fontsource/inter": "5.3.0",
-    "@fontsource/lora": "5.3.0",
-    "@fontsource/noto-sans": "5.3.0",
-    "@fontsource/open-sans": "5.3.0",
-    "@fontsource/patrick-hand": "5.3.0",
-    "@fontsource/reenie-beanie": "5.3.0",
-    "@fontsource/roboto": "5.3.0",
-    "@fontsource/roboto-mono": "5.3.0",
-    "@fontsource/rock-salt": "5.3.0",
-    "@fontsource/shadows-into-light": "5.3.0",
+    "@fontsource/architects-daughter": "5.3.1",
+    "@fontsource/caveat": "5.3.1",
+    "@fontsource/homemade-apple": "5.3.1",
+    "@fontsource/indie-flower": "5.3.1",
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/lora": "5.3.1",
+    "@fontsource/noto-sans": "5.3.1",
+    "@fontsource/open-sans": "5.3.1",
+    "@fontsource/patrick-hand": "5.3.1",
+    "@fontsource/reenie-beanie": "5.3.1",
+    "@fontsource/roboto": "5.3.1",
+    "@fontsource/roboto-mono": "5.3.1",
+    "@fontsource/rock-salt": "5.3.1",
+    "@fontsource/shadows-into-light": "5.3.1",
     "@types/node": "22.20.4",
-    "playwright": "1.63.0",
-    "tsx": "4.23.15"
+    "playwright": "1.66.0",
+    "tsx": "4.23.16"
   }
 }

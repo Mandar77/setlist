@@ -13,17 +13,17 @@
     "test:conformance": "vitest run --config vitest.conformance.config.ts"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "any-ascii": "0.3.3",
-    "zod": "4.6.5"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "10.0.0",
-    "@stryker-mutator/vitest-runner": "10.0.0",
-    "@vitest/coverage-v8": "5.0.1",
+    "@stryker-mutator/core": "10.1.1",
+    "@stryker-mutator/vitest-runner": "10.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
-    "fast-check": "4.10.2",
-    "playwright": "1.63.0",
-    "tsx": "4.23.15"
+    "fast-check": "4.11.0",
+    "playwright": "1.66.0",
+    "tsx": "4.23.16"
   }
 }
